@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Huddle — Move together. Win together.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark">H</span>
+      <span class="brand-name">Huddle</span>
+    </div>
+    <nav class="tabs" id="tabs">
+      <button class="tab active" data-view="home">Home</button>
+      <button class="tab" data-view="challenges">Challenges</button>
+      <button class="tab" data-view="leaderboard">Leaderboard</button>
+      <button class="tab" data-view="profile">Profile</button>
+    </nav>
+    <div class="who">
+      <label for="userSelect">You're viewing as</label>
+      <select id="userSelect"></select>
+    </div>
+  </header>
+
+  <main class="app-main" id="app-main">
+
+    <section class="view active" id="view-home">
+      <div class="grid-2col">
+        <div>
+          <div class="card dark stat-card">
+            <div class="stat-row">
+              <div>
+                <div class="stat-label">Today's steps</div>
+                <div class="stat-num" id="stepCount">0</div>
+              </div>
+              <div class="stat-goal">Goal <b id="goalNum">10,000</b></div>
+            </div>
+            <div class="progress-track"><div class="progress-fill" id="homeProgress"></div></div>
+            <div class="log-row">
+              <button class="log-btn" data-type="steps" data-value="1000">+ 1,000 steps</button>
+              <button class="log-btn ghost" data-type="minutes" data-value="15">+ 15 min workout</button>
+            </div>
+          </div>
+
+          <div class="section-head"><h3>Your Challenges</h3></div>
+          <div id="homeChallenges" class="stack"></div>
+        </div>
+
+        <div>
+          <div class="section-head"><h3>Friend Activity</h3></div>
+          <div id="feedList" class="card feed-card"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="view" id="view-challenges">
+      <h2 class="screen-title">Challenges</h2>
+      <p class="screen-sub">Join a challenge to start competing with friends.</p>
+      <div id="discoverGrid" class="grid-cards"></div>
+    </section>
+
+    <section class="view" id="view-leaderboard">
+      <h2 class="screen-title">Leaderboard</h2>
+      <select class="lb-select" id="lbSelect"></select>
+      <div class="podium" id="podium"></div>
+      <div id="lbList" class="stack"></div>
+    </section>
+
+    <section class="view" id="view-profile">
+      <div class="profile-grid">
+        <div class="card profile-header">
+          <div class="av-lg" id="profAvatar">M</div>
+          <div class="pname" id="profName">—</div>
+          <div class="psub">Huddle member</div>
+        </div>
+        <div class="card stats-strip">
+          <div><div class="n" id="pChallenges">0</div><div class="l">Challenges</div></div>
+          <div><div class="n" id="pBadges">0</div><div class="l">Badges</div></div>
+          <div><div class="n" id="pSteps">0</div><div class="l">Total steps</div></div>
+        </div>
+      </div>
+      <div class="section-head"><h3>Badges</h3></div>
+      <div class="badge-grid" id="badgeGrid"></div>
+    </section>
+
+  </main>
+
+  <div class="toast" id="toast"></div>
+
+  <footer class="foot">
+    Huddle — a Pocket Foundry client project &middot; demo build, single-server deployment
+  </footer>
+
+<script src="/app.js"></script>
+</body>
+</html>

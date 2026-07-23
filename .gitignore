@@ -1,0 +1,6 @@
+# Runtime database — recreated automatically on first start
+huddle.db
+
+# Node
+node_modules/
+npm-debug.log*

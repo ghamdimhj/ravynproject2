@@ -1,0 +1,14 @@
+{
+  "name": "huddle-webapp",
+  "version": "1.0.0",
+  "description": "Huddle — a social fitness challenge webapp. Pocket Foundry client project (Ravyn Academy Project 2).",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "dependencies": {},
+  "license": "UNLICENSED"
+}
